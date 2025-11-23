@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geolocation API Finder</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1><i class="fa-solid fa-location-dot"></i> Geolocation Finder</h1>
+
+        <p class="subtitle">Get your live coordinates with one click — powered by the native Geolocation API.</p>
+
+        <button id="locateBtn">
+            <i class="fa-solid fa-compass"></i>
+            Get Current Location
+        </button>
+
+        <div class="card hidden" id="resultCard">
+            <h2>Your Location</h2>
+
+            <div class="row">
+                <i class="fa-solid fa-map-pin"></i>
+                <span id="lat">Latitude: --</span>
+            </div>
+
+            <div class="row">
+                <i class="fa-solid fa-map-pin"></i>
+                <span id="lon">Longitude: --</span>
+            </div>
+
+            <div class="row">
+                <i class="fa-solid fa-stopwatch"></i>
+                <span id="accuracy">Accuracy: --</span>
+            </div>
+        </div>
+
+        <p id="status"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
